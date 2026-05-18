@@ -50,6 +50,18 @@ A Warden should not:
 
 Copy [`profiles/warden.md`](profiles/warden.md) into your agent system prompt, project skill, or recurring scheduled job.
 
+For Hermes, install or copy the packaged skill from
+[`skills/openworden/SKILL.md`](skills/openworden/SKILL.md). Then give Hermes the
+canonical SSOT issue link:
+
+```bash
+hermes chat --skills openworden -q \
+  'Use https://github.com/OWNER/REPO/issues/123 as the SSOT and run a Warden review.'
+```
+
+See [`examples/hermes-ssot-warden-prompt.md`](examples/hermes-ssot-warden-prompt.md)
+for a reusable one-shot and recurring-job prompt.
+
 Minimal prompt:
 
 ```text
@@ -116,10 +128,12 @@ See [`examples/issue-961-case-study.md`](examples/issue-961-case-study.md) for a
 ## Repository layout
 
 ```text
-profiles/warden.md                 Portable Warden agent profile
-examples/issue-961-case-study.md    Public case study using Q00/ouroboros#961
-README.md                           Project overview
-LICENSE                             MIT license
+profiles/warden.md                     Portable Warden agent profile
+skills/openworden/SKILL.md              Hermes skill for SSOT-based Warden runs
+examples/hermes-ssot-warden-prompt.md   Hermes one-shot and recurring prompt
+examples/issue-961-case-study.md        Public case study using Q00/ouroboros#961
+README.md                               Project overview
+LICENSE                                 MIT license
 ```
 
 ## When to use OpenWorden
