@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="OpenWorden banner" width="100%" />
+</p>
+
 # OpenWorden
 
 OpenWorden packages the **Warden pattern**: a general-purpose AI agent profile for keeping autonomous work aligned with a canonical source of truth.
