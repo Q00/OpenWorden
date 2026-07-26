@@ -1,6 +1,6 @@
-# Contributing to OpenWorden
+# Contributing to OpenWarden
 
-OpenWorden is intentionally small. Contributions should improve the Warden pattern without turning it into a full project-management platform.
+OpenWarden is intentionally small. Contributions should improve the Warden pattern without turning it into a full project-management platform.
 
 Good contributions:
 

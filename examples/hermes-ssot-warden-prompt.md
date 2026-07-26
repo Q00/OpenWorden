@@ -1,12 +1,12 @@
 # Hermes SSOT Warden Prompt
 
-Use this prompt when you want Hermes to run OpenWorden against a single
+Use this prompt when you want Hermes to run OpenWarden against a single
 canonical GitHub issue.
 
 Replace `<SSOT issue URL>` with the issue that defines the canonical direction.
 
 ```text
-Act as the OpenWorden Warden for this project.
+Act as the OpenWarden Warden for this project.
 
 Canonical SSOT:
 <SSOT issue URL>
@@ -38,14 +38,14 @@ Output:
 ## Example Hermes CLI usage
 
 ```bash
-hermes chat --skills openworden -q \
+hermes chat --skills openwarden -q \
   'Use https://github.com/OWNER/REPO/issues/123 as the SSOT and run a Warden review.'
 ```
 
 ## Example recurring job prompt
 
 ```text
-Every morning, act as the OpenWorden Warden.
+Every morning, act as the OpenWarden Warden.
 
 Canonical SSOT:
 https://github.com/OWNER/REPO/issues/123

@@ -1,8 +1,8 @@
 ---
-name: openworden
+name: openwarden
 description: Use when the user wants a Warden review from an SSOT issue, roadmap, RFC, or brief. Turns a canonical source link plus active work surfaces into an evidence-backed alignment review without implementing, approving, merging, or force-closing work.
 version: 1.0.0
-author: OpenWorden contributors
+author: OpenWarden contributors
 license: MIT
 metadata:
   hermes:
@@ -10,11 +10,11 @@ metadata:
     related_skills: [github-repo-management, github-code-review, github-issues]
 ---
 
-# OpenWorden Warden Skill
+# OpenWarden Warden Skill
 
 ## Overview
 
-OpenWorden turns Hermes into a **Warden**: a recurring reviewer that keeps
+OpenWarden turns Hermes into a **Warden**: a recurring reviewer that keeps
 agentic work aligned with a canonical source of truth, usually an issue,
 roadmap, RFC, project brief, Linear/Jira epic, Notion page, or research log.
 
@@ -186,7 +186,7 @@ surface to create or inspect.
 When the user gives a GitHub SSOT issue link, use this prompt shape internally:
 
 ```text
-Act as the OpenWorden Warden for this project.
+Act as the OpenWarden Warden for this project.
 
 Canonical SSOT:
 <SSOT issue URL>
@@ -224,7 +224,7 @@ scheduled runs do not inherit chat context.
 Example schedule intent:
 
 ```text
-Every morning, act as the OpenWorden Warden for <SSOT URL>. Inspect open PRs,
+Every morning, act as the OpenWarden Warden for <SSOT URL>. Inspect open PRs,
 open issues, SSOT comments, and linked work. Classify important items against
 the SSOT and report bottom line, evidence, drift, blockers, and next action. Do
 not mutate GitHub state unless explicitly authorized in the prompt.

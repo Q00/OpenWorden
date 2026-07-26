@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" alt="OpenWorden banner" width="100%" />
+  <img src="assets/banner.png" alt="OpenWarden banner" width="100%" />
 </p>
 
-# OpenWorden
+# OpenWarden
 
-OpenWorden packages the **Warden pattern**: a general-purpose AI agent profile for keeping autonomous work aligned with a canonical source of truth.
+OpenWarden packages the **Warden pattern**: a general-purpose AI agent profile for keeping autonomous work aligned with a canonical source of truth.
 
 A Warden is not an implementation bot. It is a recurring reviewer that reads the project’s canonical issue, roadmap, RFC, or brief; compares active work against that direction; flags drift; recommends cancellation when needed; and leaves a short, evidence-backed review note so humans can re-enter the project quickly.
 
@@ -20,7 +20,7 @@ AI agents are increasingly good at continuing work, opening PRs, creating issues
 - completed-work claims lack evidence;
 - nobody can tell what should happen next.
 
-OpenWorden turns direction-keeping into an explicit reusable agent role.
+OpenWarden turns direction-keeping into an explicit reusable agent role.
 
 ## The Warden loop
 
@@ -55,11 +55,11 @@ A Warden should not:
 Copy [`profiles/warden.md`](profiles/warden.md) into your agent system prompt, project skill, or recurring scheduled job.
 
 For Hermes, install or copy the packaged skill from
-[`skills/openworden/SKILL.md`](skills/openworden/SKILL.md). Then give Hermes the
+[`skills/openwarden/SKILL.md`](skills/openwarden/SKILL.md). Then give Hermes the
 canonical SSOT issue link:
 
 ```bash
-hermes chat --skills openworden -q \
+hermes chat --skills openwarden -q \
   'Use https://github.com/OWNER/REPO/issues/123 as the SSOT and run a Warden review.'
 ```
 
@@ -133,14 +133,14 @@ See [`examples/issue-961-case-study.md`](examples/issue-961-case-study.md) for a
 
 ```text
 profiles/warden.md                     Portable Warden agent profile
-skills/openworden/SKILL.md              Hermes skill for SSOT-based Warden runs
+skills/openwarden/SKILL.md              Hermes skill for SSOT-based Warden runs
 examples/hermes-ssot-warden-prompt.md   Hermes one-shot and recurring prompt
 examples/issue-961-case-study.md        Public case study using Q00/ouroboros#961
 README.md                               Project overview
 LICENSE                                 MIT license
 ```
 
-## When to use OpenWorden
+## When to use OpenWarden
 
 Use it when your project has:
 

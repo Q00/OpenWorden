@@ -1,6 +1,6 @@
 ---
 name: Warden case study
-about: Share how you used OpenWorden with a canonical issue, roadmap, RFC, or project brief.
+about: Share how you used OpenWarden with a canonical issue, roadmap, RFC, or project brief.
 title: "Case study: <project or surface>"
 labels: case-study
 assignees: ''

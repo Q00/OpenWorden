@@ -1,6 +1,6 @@
 # Case Study: Using GitHub Issue #961 as a Warden SSOT
 
-This case study documents the pattern that motivated OpenWorden.
+This case study documents the pattern that motivated OpenWarden.
 
 ## Public reference
 
